@@ -1,4 +1,4 @@
-# Welcome to the farma-frontend wiki!
+# Welcome to the Farma Frontend wiki!
 
 ## About the project
 
