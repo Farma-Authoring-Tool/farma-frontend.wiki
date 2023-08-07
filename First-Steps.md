@@ -22,13 +22,7 @@ Access the cdms folder:
     $ cd farma-frontend
 
 ### 4. Install the Dependencies:
-in the first configuration, it is necessary to install the dependencies:
 
-    $ npm install
-
-    $ npm run dev
-
-Update Vite Config
 We need to specify the host and port in vite.config.js in order to work with the Docker.
 
     $ docker-compose.yml
@@ -40,11 +34,9 @@ We need to specify the host and port in vite.config.js in order to work with the
     $ docker compose exec farma yarn run dev
 
 
-### 6. Start 
+### 6. Started 
 
-    $ docker compose up -d
-
- and access 'localhost:8000' to view the index screen
+Access 'localhost:8000' to view the index screen
 
 ## Developing your contribution to the Project:
 
@@ -111,3 +103,7 @@ ex: git commit -m "feat(api): exemple description"
 Send your contribution to your repository
 
     $ git push -u origin your-branch
+
+### 4. Create the PR at Github
+
+Fill the templates ans see the Github Actions to check if all tests pass.
