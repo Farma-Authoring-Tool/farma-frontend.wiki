@@ -36,6 +36,8 @@ We need to specify the host and port in vite.config.js in order to work with the
 
 ### 6. Started 
 
+    $ docker compose up -d
+
 Access 'localhost:8000' to view the index screen
 
 ## Developing your contribution to the Project:
